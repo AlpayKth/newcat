@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: blue;
+            color: white;
+        }
+
+        header {
+            background-color: navy;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            display: none;
+            padding: 40px;
+            text-align: center;
+        }
+
+        section:target {
+            display: block;
+        }
+
+        #home {
+            display: block;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            color: black;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 2px 2px 10px black;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: navy;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cat World</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#breeds">Breeds</a>
+        <a href="#care">Care</a>
+        <a href="#gallery">Gallery</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Discover everything about cats—breeds, care tips, and adorable pictures!</p>
+    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131" width="300">
+</section>
+
+<section id="breeds">
+    <h2>Cat Breeds</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006">
+            <h3>Persian</h3>
+            <p>Known for long fur and calm personality.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1595433562696-9a8c9b7d7c4b">
+            <h3>Siamese</h3>
+            <p>Very vocal and friendly breed.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4">
+            <h3>Maine Coon</h3>
+            <p>Large, gentle, and fluffy cats.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987">
+            <h3>Bengal</h3>
+            <p>Active cats with leopard-like patterns.</p>
+        </div>
+    </div>
+</section>
+
+<section id="care">
+    <h2>Cat Care Tips</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8">
+            <h3>Grooming</h3>
+            <p>Brush your cat regularly to keep fur clean.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0">
+            <h3>Feeding</h3>
+            <p>Provide healthy and balanced meals.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803">
+            <h3>Hydration</h3>
+            <p>Always give clean water.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+
+    <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0">
+    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131">
+    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d">
+    <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987">
+    <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006">
+    <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4">
+</section>
+
+<footer>
+    <p>Created by Alpay, Keith 🐾</p>
+</footer>
+
+</body>
+      </html>
